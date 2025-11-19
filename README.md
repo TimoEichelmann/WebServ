@@ -39,7 +39,11 @@ make
 
 Run:
 ```bash
+
 ./webserv [optional_config_file]
 ```
 
 If no config file is provided, a default configuration is used.
+
+## Authors
+Timo Eichelmann, [Helen Sirenko](https://github.com/hsirenko)
